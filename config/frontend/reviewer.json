@@ -1,6 +1,10 @@
 {
   "reviewers": [
     {
+      "name": "이준영",
+      "githubName": "ff1451"
+    },
+    {
       "name": "박성주",
       "githubName": "ParkSungju01"
     },
